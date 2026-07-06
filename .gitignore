@@ -1,0 +1,18 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local-only Claude Code settings and runtime state
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
+
+# Stray export artifacts / notes not part of the app source
+API-ID.txt
+firebase-applet-config.json
+microhub.zip
+stitch_microhub_ui_ux_platform.zip
